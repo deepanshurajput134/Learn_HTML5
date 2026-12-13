@@ -1,0 +1,32 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Picture and Source</title>
+</head>
+<body>
+
+    <h1>Responsive Picture Example</h1>
+
+    <picture>
+
+        <source
+            media="(max-width: 600px)"
+            srcset="https://placehold.co/400x300/blue/white">
+
+        <source
+            media="(min-width: 601px)"
+            srcset="https://placehold.co/800x400/green/white">
+
+        <img
+            src="https://placehold.co/800x400"
+            alt="Responsive sample image"
+            width="100%"
+        >
+
+    </picture>
+
+</body>
+</html>

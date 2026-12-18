@@ -1,0 +1,40 @@
+<!-- HTML form mein kuch attributes use karke basic validation laga sakte hain. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Form Validation</title>
+</head>
+<body>
+
+    <h1>Form Validation</h1>
+
+    <form>
+
+        <label>Name:</label>
+        <input type="text" required minlength="3" maxlength="30">
+
+        <br><br>
+
+        <label>Email:</label>
+        <input type="email" required>
+
+        <br><br>
+
+        <label>Age:</label>
+        <input type="number" min="18" max="60">
+
+        <br><br>
+
+        <label>Username:</label>
+        <input type="text" pattern="[A-Za-z]{3,12}"
+               title="Enter 3 to 12 English letters">
+
+        <br><br>
+
+        <button type="submit">Submit</button>
+
+    </form>
+
+</body>
+</html>
